@@ -1,0 +1,13 @@
+
+.click {
+    width: 70px;
+    height: 70px;
+    background-color: blue;
+    color: beige;
+}
+
+
+.img {
+    display: flex;
+    justify-content: center;
+}
